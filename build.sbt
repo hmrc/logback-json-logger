@@ -21,19 +21,19 @@ lazy val root = Project("logback-json-logger", file("."))
   .settings(
     majorVersion        := 5,
     isPublicArtefact    := true,
-    scalaVersion        := "2.13.16",
-    crossScalaVersions  := Seq("2.13.16", "3.3.6"),
+    scalaVersion        := "2.13.18",
+    crossScalaVersions  := Seq("2.13.18", "3.3.9"),
     libraryDependencies ++= Seq(
-      "org.apache.commons"             %  "commons-lang3"           % "3.20.0",
+      "org.apache.commons"             %  "commons-lang3"           % "3.22.0",
       // jackson and logback will be evicted depending on the version of Play
       "com.fasterxml.jackson.core"     %  "jackson-core"            % "2.14.3",
       "com.fasterxml.jackson.core"     %  "jackson-databind"        % "2.14.3",
-      "ch.qos.logback"                 %  "logback-core"            % "1.5.17",
-      "ch.qos.logback"                 %  "logback-classic"         % "1.5.17",
-      "com.typesafe"                   %  "config"                  % "1.4.3",
+      "ch.qos.logback"                 %  "logback-core"            % "1.6.8",
+      "ch.qos.logback"                 %  "logback-classic"         % "1.6.8",
+      "com.typesafe"                   %  "config"                  % "1.4.10",
       "com.vladsch.flexmark"           %  "flexmark-all"            % "0.64.8"    % Test,
-      "org.scalatest"                  %% "scalatest"               % "3.2.17"    % Test,
-      "org.scalatestplus"              %% "mockito-4-11"            % "3.2.17.0"  % Test,
-      "org.playframework"              %% "play-json"               % "3.0.4"     % Test
+      "org.scalatest"                  %% "scalatest"               % "3.2.20"    % Test,
+      "org.scalatestplus"              %% "mockito-5-23"            % "3.2.20.0"  % Test,
+      "org.playframework"              %% "play-json"               % "3.0.6"     % Test
     )
   )
