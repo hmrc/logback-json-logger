@@ -22,7 +22,7 @@ lazy val root = Project("logback-json-logger", file("."))
     majorVersion        := 5,
     isPublicArtefact    := true,
     scalaVersion        := "2.13.18",
-    crossScalaVersions  := Seq("2.13.18", "3.3.6"),
+    crossScalaVersions  := Seq("2.13.18", "3.3.9"),
     libraryDependencies ++= Seq(
       "org.apache.commons"             %  "commons-lang3"           % "3.22.0",
       // jackson and logback will be evicted depending on the version of Play
